@@ -1,3 +1,5 @@
+// time complexity O(n+m)
+/*
 class Solution {
 public:
     string customSortString(string order, string s) {
@@ -21,6 +23,24 @@ public:
                 }
             }
         }
+        return ans;
+    }
+};
+*/
+// ek aur approach
+class Solution {
+public:
+    string customSortString(string order, string s) {
+        string ans;
+        for(auto ch:order){
+            int pos = s.find(ch);
+            while(pos != string::npos){
+                ans+=ch;
+                s.erase(pos, 1);
+                pos = s.find(ch);
+            }
+        }
+        ans+=s;
         return ans;
     }
 };
