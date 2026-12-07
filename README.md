@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tiwarianish1830-svg/DSA/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/tiwarianish1830-svg/DSA/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/tiwarianish1830-svg/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0445-add-two-numbers-ii](https://github.com/tiwarianish1830-svg/DSA/tree/master/0445-add-two-numbers-ii) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tiwarianish1830-svg/DSA/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/tiwarianish1830-svg/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/tiwarianish1830-svg/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/tiwarianish1830-svg/DSA/tree/master/0069-sqrtx) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tiwarianish1830-svg/DSA/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/tiwarianish1830-svg/DSA/tree/master/0143-reorder-list) |
 | [0509-fibonacci-number](https://github.com/tiwarianish1830-svg/DSA/tree/master/0509-fibonacci-number) |
 ## Binary Search
