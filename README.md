@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/tiwarianish1830-svg/DSA/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/tiwarianish1830-svg/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0645-set-mismatch](https://github.com/tiwarianish1830-svg/DSA/tree/master/0645-set-mismatch) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/tiwarianish1830-svg/DSA/tree/master/0791-custom-sort-string) |
 | [0888-fair-candy-swap](https://github.com/tiwarianish1830-svg/DSA/tree/master/0888-fair-candy-swap) |
 | [0997-find-the-town-judge](https://github.com/tiwarianish1830-svg/DSA/tree/master/0997-find-the-town-judge) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/tiwarianish1830-svg/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/tiwarianish1830-svg/DSA/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/tiwarianish1830-svg/DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0821-shortest-distance-to-a-character](https://github.com/tiwarianish1830-svg/DSA/tree/master/0821-shortest-distance-to-a-character) |
 | [0888-fair-candy-swap](https://github.com/tiwarianish1830-svg/DSA/tree/master/0888-fair-candy-swap) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/tiwarianish1830-svg/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/tiwarianish1830-svg/DSA/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/tiwarianish1830-svg/DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0791-custom-sort-string](https://github.com/tiwarianish1830-svg/DSA/tree/master/0791-custom-sort-string) |
 | [0888-fair-candy-swap](https://github.com/tiwarianish1830-svg/DSA/tree/master/0888-fair-candy-swap) |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/tiwarianish1830-svg/DSA/tree/master/0067-add-binary) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0696-count-binary-substrings](https://github.com/tiwarianish1830-svg/DSA/tree/master/0696-count-binary-substrings) |
 | [0791-custom-sort-string](https://github.com/tiwarianish1830-svg/DSA/tree/master/0791-custom-sort-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/tiwarianish1830-svg/DSA/tree/master/0821-shortest-distance-to-a-character) |
@@ -326,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/tiwarianish1830-svg/DSA/tree/master/0561-array-partition) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/0912-sort-an-array) |
 | [1090-largest-values-from-labels](https://github.com/tiwarianish1830-svg/DSA/tree/master/1090-largest-values-from-labels) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tiwarianish1830-svg/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -385,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0506-relative-ranks](https://github.com/tiwarianish1830-svg/DSA/tree/master/0506-relative-ranks) |
 | [0658-find-k-closest-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/tiwarianish1830-svg/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -395,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -412,4 +419,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/tiwarianish1830-svg/DSA/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
