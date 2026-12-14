@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2562-find-the-array-concatenation-value](https://github.com/tiwarianish1830-svg/DSA/tree/master/2562-find-the-array-concatenation-value) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/tiwarianish1830-svg/DSA/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2706-buy-two-chocolates](https://github.com/tiwarianish1830-svg/DSA/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/tiwarianish1830-svg/DSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/tiwarianish1830-svg/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/tiwarianish1830-svg/DSA/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2563-count-the-number-of-fair-pairs](https://github.com/tiwarianish1830-svg/DSA/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2578-split-with-minimum-sum](https://github.com/tiwarianish1830-svg/DSA/tree/master/2578-split-with-minimum-sum) |
+| [2706-buy-two-chocolates](https://github.com/tiwarianish1830-svg/DSA/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/tiwarianish1830-svg/DSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/tiwarianish1830-svg/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/tiwarianish1830-svg/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2578-split-with-minimum-sum](https://github.com/tiwarianish1830-svg/DSA/tree/master/2578-split-with-minimum-sum) |
+| [2706-buy-two-chocolates](https://github.com/tiwarianish1830-svg/DSA/tree/master/2706-buy-two-chocolates) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
