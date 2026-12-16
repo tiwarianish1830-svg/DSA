@@ -1,3 +1,4 @@
+/*
 class Solution {
 public:
     bool isGood(vector<int>& nums) {
@@ -13,5 +14,22 @@ public:
             if(nums[i]!=arr[i])return false;
         }
         return true;
+    }
+};
+*/
+class Solution {
+public:
+    bool isGood(vector<int>& nums) {
+        int n = nums.size()-1;
+        vector<int>arr(n+1,0);
+        for(auto x:nums){
+            if(x>n)return false;
+            arr[x]++;
+        }
+        for(int i=1 ; i<n ; i++){
+            if(arr[i]!=1)return false;
+        }
+       if(arr[n]!= 2)return false;
+       return true;
     }
 };
