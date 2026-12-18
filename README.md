@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/tiwarianish1830-svg/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tiwarianish1830-svg/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/tiwarianish1830-svg/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Math
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/tiwarianish1830-svg/DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 ## Greedy
 |  |
 | ------- |
