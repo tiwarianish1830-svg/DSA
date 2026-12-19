@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/tiwarianish1830-svg/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3978-unique-middle-element](https://github.com/tiwarianish1830-svg/DSA/tree/master/3978-unique-middle-element) |
 ## Math
 |  |
 | ------- |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tiwarianish1830-svg/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/tiwarianish1830-svg/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/tiwarianish1830-svg/DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [3978-unique-middle-element](https://github.com/tiwarianish1830-svg/DSA/tree/master/3978-unique-middle-element) |
 ## Divide and Conquer
 |  |
 | ------- |
