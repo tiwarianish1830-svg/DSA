@@ -1,3 +1,5 @@
+// space complexity o(n)
+/*
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
@@ -12,6 +14,24 @@ public:
             }
         }
         sort(ans.begin(),ans.end());
+        return ans;
+    }
+};
+*/
+
+class Solution {
+public:
+    vector<int> toggleLightBulbs(vector<int>& bulbs) {
+        int freq[101] = {0};
+        for(auto x : bulbs) {
+            freq[x]++;
+        }
+        vector<int> ans;
+        for(int i = 0; i <= 100; i++) {
+            if(freq[i] % 2 != 0) {
+                ans.push_back(i);
+            }
+        }
         return ans;
     }
 };
