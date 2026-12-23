@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/tiwarianish1830-svg/DSA/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/tiwarianish1830-svg/DSA/tree/master/2784-check-if-array-is-good) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tiwarianish1830-svg/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3842-toggle-light-bulbs](https://github.com/tiwarianish1830-svg/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/tiwarianish1830-svg/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3467-transform-array-by-parity](https://github.com/tiwarianish1830-svg/DSA/tree/master/3467-transform-array-by-parity) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tiwarianish1830-svg/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3745-maximize-expression-of-three-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3745-maximize-expression-of-three-elements) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3467-transform-array-by-parity](https://github.com/tiwarianish1830-svg/DSA/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/tiwarianish1830-svg/DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tiwarianish1830-svg/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3745-maximize-expression-of-three-elements) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
@@ -336,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2578-split-with-minimum-sum](https://github.com/tiwarianish1830-svg/DSA/tree/master/2578-split-with-minimum-sum) |
 | [2706-buy-two-chocolates](https://github.com/tiwarianish1830-svg/DSA/tree/master/2706-buy-two-chocolates) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tiwarianish1830-svg/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tiwarianish1830-svg/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/tiwarianish1830-svg/DSA/tree/master/3745-maximize-expression-of-three-elements) |
 ## Graph Theory
