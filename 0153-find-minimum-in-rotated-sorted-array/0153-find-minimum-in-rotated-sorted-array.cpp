@@ -18,16 +18,18 @@ class Solution {
 public:
     int findMin(vector<int>& nums) {
         int start = 0;
-        int end = nums.size()-1;
-        while(start<end){
-            int mid = start+(end-start)/2;
-            if (nums[mid] > nums[end]) {
+        int end = nums.size() - 1;
+        while(start <= end) {
+            int mid = start + (end - start) / 2;
+            int next = (mid + 1) % nums.size();
+            int prev = (mid - 1 + nums.size()) % nums.size();
+            if(nums[mid] <= nums[next] && nums[mid] <= nums[prev])
+                return nums[mid];
+            if(nums[mid] > nums[end])
                 start = mid + 1;
-            }
-            else {
-                end = mid;
-            }
+            else
+                end = mid - 1;
         }
-        return nums[start];
+        return -1;
     }
 };
